@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MappingLibrary") (type "KiCad") (uri "${KIPRJMOD}/../Mapping/Ultrasonic Mapping/MappingLibrary.kicad_sym") (options "") (descr "Rover sensor symbols"))
+	(lib (name "MotorDrivers") (type "KiCad") (uri "${KIPRJMOD}/../Mapping/Ultrasonic Mapping/MotorDrivers.kicad_sym") (options "") (descr "Rover motor driver symbols"))
+)
