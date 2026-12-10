@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -456,7 +456,7 @@
   "sheets": [
     [
       "6ffd98bc-b7a6-4b6a-af97-119aaec6cc6b",
-      "FullCurcuit"
+      "FullCircuit"
     ]
   ],
   "text_variables": {},
